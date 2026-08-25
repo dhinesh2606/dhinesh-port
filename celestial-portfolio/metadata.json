@@ -1,0 +1,6 @@
+{
+  "name": "Celestial Portfolio",
+  "description": "A premium futuristic developer portfolio with animated universe background, rich interactive sections, Supabase integration, full CRUD admin dashboard, and project exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
